@@ -1,6 +1,6 @@
 # Canine Training Tracker
 
-A local Python 3.10+ command-line training journal. Initial implementation generated with AI assistance for study and extension; not evidence of independent authorship.
+A local Python 3.10+ command-line training journal.
 
 ## Run
 
@@ -14,4 +14,4 @@ SQLite stores sessions locally. Reports aggregate attempts rather than averaging
 
 ## Extend
 
-Add CSV export, distraction levels, and a migration system. Write tests for each change and document your own contributions before submitting as a work sample.
+Add CSV export, distraction levels, and a migration system. Write tests for each change.
